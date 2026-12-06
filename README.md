@@ -2,15 +2,15 @@
 
 ## Configurations Implemented
 - Role-Based Access Control (RBAC)
-Separated access between the accounting, IT, and marketing departments to apply least privilege
-Assigned each department's security group the Contributor role on its own resource group only
-Tagged resources by department and verified in Access control (IAM) that each resource group lists only its matching department group
+  - Separated access between the accounting, IT, and marketing departments to apply least privilege
+  - Assigned each department's security group the Contributor role on its own resource group only
+  - Tagged resources by department and verified in Access control (IAM) that each resource group lists only its matching department group
 - Azure Key Vault
-Restricted each department's key vault so that only that department's users hold access
-Enabled soft delete and purge protection on each vault to prevent permanent loss of encryption keys
+  - Restricted each department's key vault so that only that department's users hold access
+  - Enabled soft delete and purge protection on each vault to prevent permanent loss of encryption keys
 - Backups
-Created a backup policy in a Recovery Services vault with a daily 7:00 PM Eastern Time schedule and 45-day daily retention
-Set instant recovery snapshot retention to 3 days and assigned the virtual machines to the policy
+  - Created a backup policy in a Recovery Services vault with a daily 7:00 PM Eastern Time schedule and 45-day daily retention
+  - Set instant recovery snapshot retention to 3 days and assigned the virtual machines to the policy
 ## Tools
 - Microsoft Azure portal
 - Microsoft Entra ID (security groups)
