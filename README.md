@@ -11,7 +11,7 @@ Enabled soft delete and purge protection on each vault to prevent permanent loss
 Backups
 Created a backup policy in a Recovery Services vault with a daily 7:00 PM Eastern Time schedule and 45-day daily retention
 Set instant recovery snapshot retention to 3 days and assigned the virtual machines to the policy
-#Tools
+## Tools
 Microsoft Azure portal
 Microsoft Entra ID (security groups)
 Azure RBAC (Access control / IAM)
